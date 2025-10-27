@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    <string name="man_text">Hombre</string>
+    <string name="woman_text">Mujer</string>
+    <string name="height_text">Altura</string>
+    <string name="weight_text">Peso</string>
+    <string name="age_text">Edad</string>
+    <string name="calcular_text">Calcular</string>
+    <string name="result_text">Tu IMC es:</string>"
+
+
+</resources>
